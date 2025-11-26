@@ -68,14 +68,15 @@ public class tugas3b
     {
         Graph g = new Graph(8);
 
-        g.addEdge(0, 1); // a1 -> a2
-        g.addEdge(0, 2); // a1 -> a3
-        g.addEdge(1, 3); // a2 -> a4
-        g.addEdge(1, 4); // a2 -> a5
-        g.addEdge(2, 5); // a3 -> a6
-        g.addEdge(4, 6); // a5 -> a7
-        g.addEdge(6, 7); // a7 -> a8
+        g.addEdge(0, 1);
+        g.addEdge(0, 2); 
+        g.addEdge(1, 3); 
+        g.addEdge(1, 4); 
+        g.addEdge(2, 5);
+        g.addEdge(4, 6); 
+        g.addEdge(6, 7); 
 
         g.BFS("a1", "a7");
     }
 }
+
